@@ -1,0 +1,87 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Redesign chat UI to match ChatGPT-style layout from uploaded screenshot",
+  "requirements": [
+    {
+      "id": "REQ-5",
+      "summary": "Redesign overall layout to match ChatGPT interface with narrow left sidebar, clean top header, centered welcome heading, and wide centered input box",
+      "acceptanceCriteria": [
+        "Left sidebar is narrow and displays icon+label nav items: New Chat, History, Settings",
+        "Top header shows the app name with a clean, minimal appearance",
+        "Welcome screen displays a single large centered heading with no extraneous suggestion chips",
+        "Input box spans a large centered width with attachment (+), mic, and send icons",
+        "Layout matches the visual density and spacing of the uploaded ChatGPT screenshot",
+        "Dark background color closely matches the near-black (#212121 or equivalent) from the screenshot"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Update the root layout structure to match ChatGPT's composition: ensure the sidebar is narrower (max-w-[260px]), remove any padding that creates excessive spacing, and adjust the main content area to use the full remaining width. Update the dark background color scheme to use #212121 or a similar near-black tone throughout the app container."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Update the CSS custom properties for dark mode to use near-black (#212121) as the primary background color instead of the current dark value. Adjust foreground and surface colors to ensure proper contrast against the darker background, matching the visual density and color palette from the ChatGPT screenshot."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Update the Tailwind theme colors to include the ChatGPT-style near-black background (#212121), lighter surface colors for sidebar items, and ensure the color system supports the minimal aesthetic from the screenshot. Adjust spacing and sizing scales if needed to match the reference layout density."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Update sidebar to render icon+label navigation rows with uniform height, subtle hover highlight, and user profile row pinned to bottom",
+      "acceptanceCriteria": [
+        "Each sidebar nav item shows an icon to the left of its label",
+        "Rows have consistent padding and uniform height",
+        "Hovered rows display a subtle background highlight with smooth transition",
+        "A user/profile row is visible at the bottom of the sidebar"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Sidebar.tsx",
+          "operation": "modify",
+          "description": "Redesign the sidebar navigation to match the ChatGPT screenshot: render New Chat, History, and Settings as icon+label rows with icons on the left (use appropriate icons from lucide-react). Set uniform row height (e.g., h-12), consistent horizontal padding (px-3), and add a subtle hover background (hover:bg-white/5 with transition-colors). Remove or simplify the 'Recent Chats' section to avoid clutter. Pin the user profile row to the bottom of the sidebar with the same styling as navigation items. Ensure the sidebar width is narrow (max-w-[260px]) matching the screenshot."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Update InputBox component to match screenshot style with pill-shaped input bar, '+' button, 'Ask anything' placeholder, mic icon, and circular send button that activates when text is present",
+      "acceptanceCriteria": [
+        "Input bar is pill/rounded-rectangle shaped and centered with generous max-width",
+        "'+' icon button appears on the left inside the input bar",
+        "Mic icon appears to the right of the text area",
+        "Circular send button is on the far right; it activates visually when text is typed",
+        "Pressing Enter or clicking send submits the message"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/InputBox.tsx",
+          "operation": "modify",
+          "description": "Redesign the input area to match the ChatGPT screenshot: create a single pill-shaped container (rounded-full or rounded-3xl) with a dark background (#2f2f2f or similar). Place a '+' icon button on the far left inside the pill, followed by the textarea with placeholder 'Ask anything' (no border, transparent background). Position the mic icon to the right of the textarea, and place a circular send button (rounded-full) on the far right. The send button should become visually active (lighter background or filled style) only when text is present. Ensure the entire input bar is centered horizontally with a generous max-width (max-w-3xl or similar) and appropriate padding inside the pill shape. Maintain Enter-to-send and click-to-send functionality."
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Replace welcome screen content with minimal layout showing only a large centered heading on dark background, removing suggestion chips",
+      "acceptanceCriteria": [
+        "Welcome screen shows only the centered heading text, no suggestion chips",
+        "Background matches the dark near-black tone from the screenshot",
+        "Heading typography is large, bold, and white/light colored"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ChatArea.tsx",
+          "operation": "modify",
+          "description": "Simplify the welcome screen to match the ChatGPT screenshot: remove the suggestion chips grid entirely. Display only a large, bold, centered heading ('What can I help you today?') in white or light gray (text-4xl lg:text-5xl font-bold text-white/90). Ensure the background is the same near-black (#212121) used throughout the app. Remove any decorative gradients or extra elements not present in the reference screenshot. Keep the message list and placeholder views for History and Settings unchanged, as they are not visible in the welcome state."
+        }
+      ]
+    }
+  ]
+}

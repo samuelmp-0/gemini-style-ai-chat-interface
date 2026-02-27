@@ -1,0 +1,13 @@
+{
+  "frontend/src/index.css": "Global styles with near-black ChatGPT-style OKLCH color system, Inter font import, scrollbar utilities, and fade/typing animation keyframes.",
+  "frontend/tailwind.config.js": "Tailwind config with Inter font, near-black surface color tokens, custom border radius, glow shadow, and fade/typing animation keyframes matching the ChatGPT aesthetic.",
+  "frontend/src/App.tsx": "Root app component managing message state, AI typing simulation, sidebar open/close, and active navigation; composes Sidebar, Header, ChatArea, and InputBox.",
+  "frontend/src/components/Sidebar.tsx": "Narrow ChatGPT-style sidebar with icon+label nav rows (New chat, Search chats, Settings), uniform h-11 row height, subtle hover highlights, and a pinned user profile row with attribution footer.",
+  "frontend/src/components/Header.tsx": "Minimal sticky top header showing the app name with a chevron dropdown indicator and a user avatar circle on the right, matching the ChatGPT screenshot layout.",
+  "frontend/src/components/ChatArea.tsx": "Main chat area showing only a large bold centered heading on the welcome screen (no suggestion chips), scrollable message list with auto-scroll, and placeholder views for History/Settings.",
+  "frontend/src/components/MessageBubble.tsx": "Animated chat bubble component rendering user messages right-aligned and AI messages left-aligned with avatars, timestamps, and distinct surface colors.",
+  "frontend/src/components/TypingIndicator.tsx": "Animated three-dot typing indicator bubble shown while the AI is generating a response.",
+  "frontend/src/components/InputBox.tsx": "Pill-shaped input bar centered with max-w-3xl, featuring a Plus button on the left, \"Ask anything\" placeholder textarea, mic icon, and a circular send button that activates visually when text is present.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder file for React Query backend hooks; no backend queries needed for this client-side chat app.",
+  "frontend/src/lib/utils.ts": "Utility function combining clsx and tailwind-merge for conditional className composition."
+}

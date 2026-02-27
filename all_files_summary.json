@@ -1,0 +1,22 @@
+{
+  "backend/main.mo": "Empty Motoko actor serving as a placeholder backend with no implemented functionality.",
+  "feature_evidence.json": "Feature evidence report mapping implemented UI features (layout redesign, sidebar, input box, chat area) to their source files, components, test IDs, and confidence levels.",
+  "frontend-file-summaries.txt": "JSON document containing one-sentence descriptions of each frontend source file for build planning reference.",
+  "frontend/index.css": "Tailwind base stylesheet defining OKLCH-based CSS custom properties for light and dark color themes including sidebar, chart, and surface tokens.",
+  "frontend/index.html": "Minimal HTML entry point titled 'Gemini-Style AI Chat Interface' that mounts the React app at the root div.",
+  "frontend/src/App.tsx": "Root app component managing message state, AI response simulation with random delays, sidebar toggle, and active navigation; composes Sidebar, Header, ChatArea, and InputBox.",
+  "frontend/src/components/ChatArea.tsx": "Chat area component rendering a welcome heading, scrollable message list with auto-scroll, typing indicator, and placeholder views for History and Settings navigation states.",
+  "frontend/src/components/Header.tsx": "Sticky top header displaying the app name with a chevron dropdown indicator, a mobile hamburger/close toggle, and a user avatar circle on the right.",
+  "frontend/src/components/InputBox.tsx": "Pill-shaped chat input bar with a Plus attachment button, auto-resizing textarea with 'Ask anything' placeholder, mic icon, and a circular send button that activates only when text is present.",
+  "frontend/src/components/MessageBubble.tsx": "Animated chat bubble rendering user messages right-aligned and AI messages left-aligned, each with an avatar, message text, and a formatted timestamp.",
+  "frontend/src/components/Sidebar.tsx": "Renders a collapsible left sidebar with navigation items (New Chat, Search, Settings), a user profile row, and an attribution footer. Handles mobile close button and active nav highlighting.",
+  "frontend/src/components/TypingIndicator.tsx": "Displays an animated three-dot typing indicator bubble with a Gemini avatar, shown while the AI is generating a response.",
+  "frontend/src/hooks/useActor.ts": "Custom hook that creates and caches an ICP backend actor using React Query, returning either an authenticated or anonymous actor based on the current Internet Identity, and invalidating dependent queries when the actor changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides an InternetIdentityProvider and useInternetIdentity hook for managing ICP Internet Identity authentication state, including login, logout, and persisted identity across page reloads.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder file indicating no backend queries are needed since all chat logic is client-side; reserved for future backend integration.",
+  "frontend/src/index.css": "Global CSS file defining dark-theme CSS custom properties (oklch palette), Tailwind base/component/utility layers, scrollbar styling, and fade-in/typing-dot keyframe animations.",
+  "frontend/src/lib/utils.ts": "Exports a cn utility function that merges Tailwind class names using clsx and tailwind-merge.",
+  "frontend/src/main.tsx": "Application entry point that mounts the React app with QueryClientProvider and InternetIdentityProvider wrapping the root App component.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration extending the theme with Inter font, oklch-based color tokens, custom surface colors, border radii, box shadows, and fade-in/typing-dot animations, with the animate and typography plugins enabled.",
+  "project_state.json": "Tracks the project's versioned state including summary, architectural notes, known issues, and a list of implemented features for a Gemini/ChatGPT-style dark-themed chat UI."
+}

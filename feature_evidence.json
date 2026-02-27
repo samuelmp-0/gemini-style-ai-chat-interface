@@ -1,0 +1,79 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-redesign-the-overall-layout-to-closely-match-the-chatgpt-interface-shown-in-the-uploaded-screenshot-a-narrow-left-sidebar-with-icon-label-navigation-items-new-chat-history-settings-a-clean-top-header-showing-only-the-app-name-with-a-subtle-dropdown-indicator-a-large-centered-welcome-heading-what-can-i-help-you-today-with-no-suggestion-chips-cluttering-the-space-and-a-wide-centered-input-box-ask-anything-with-a-attachment-button-on-the-left-and-mic-send-icons-on-the-right",
+      "featureTitle": "Redesign the overall layout to closely match the ChatGPT interface shown in the uploaded screenshot: a narrow left sidebar with icon+label navigation items (New Chat, History, Settings), a clean top header showing only the app name with a subtle dropdown indicator, a large centered welcome heading ('What can I help you today?') with no suggestion chips cluttering the space, and a wide centered input box ('Ask anything') with a + attachment button on the left and mic + send icons on the right.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-update-the-sidebar-to-render-icon-label-navigation-rows-similar-to-the-screenshot-icons-on-the-left-of-each-label-uniform-row-height-subtle-hover-highlight-and-a-user-profile-row-pinned-to-the-bottom-of-the-sidebar",
+      "featureTitle": "Update the sidebar to render icon+label navigation rows similar to the screenshot: icons on the left of each label, uniform row height, subtle hover highlight, and a user profile row pinned to the bottom of the sidebar.",
+      "files": [
+        "frontend/src/components/Sidebar.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-update-the-inputbox-component-to-match-the-screenshot-style-a-single-rounded-pill-shaped-input-bar-with-a-button-on-the-far-left-placeholder-text-ask-anything-a-microphone-icon-and-a-circular-send-button-on-the-far-right-the-send-button-should-become-active-filled-highlighted-only-when-text-is-present",
+      "featureTitle": "Update the InputBox component to match the screenshot style: a single rounded pill-shaped input bar with a '+' button on the far left, placeholder text 'Ask anything', a microphone icon, and a circular send button on the far right. The send button should become active (filled/highlighted) only when text is present.",
+      "files": [
+        "frontend/src/components/InputBox.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-replace-the-current-welcome-screen-content-in-chatarea-with-a-minimal-layout-only-a-large-bold-centered-heading-what-can-i-help-you-today-on-an-otherwise-empty-dark-background-removing-any-suggestion-chip-grid-or-decorative-elements-that-do-not-appear-in-the-reference-screenshot",
+      "featureTitle": "Replace the current welcome screen content in ChatArea with a minimal layout: only a large bold centered heading ('What can I help you today?') on an otherwise empty dark background, removing any suggestion chip grid or decorative elements that do not appear in the reference screenshot.",
+      "files": [
+        "frontend/src/components/ChatArea.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

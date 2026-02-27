@@ -1,0 +1,102 @@
+{
+  "kind": "build_request",
+  "title": "Redesign chat UI to match ChatGPT-style layout from uploaded screenshot",
+  "projectName": "Gemini Chat",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-5",
+      "text": "Redesign the overall layout to closely match the ChatGPT interface shown in the uploaded screenshot: a narrow left sidebar with icon+label navigation items (New Chat, History, Settings), a clean top header showing only the app name with a subtle dropdown indicator, a large centered welcome heading ('What can I help you today?') with no suggestion chips cluttering the space, and a wide centered input box ('Ask anything') with a + attachment button on the left and mic + send icons on the right.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "The design must look exactly similar to Google Gemini interface",
+          "frontend using react"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Left sidebar is narrow and displays icon+label nav items: New Chat, History, Settings",
+        "Top header shows the app name with a clean, minimal appearance",
+        "Welcome screen displays a single large centered heading with no extraneous suggestion chips",
+        "Input box spans a large centered width with attachment (+), mic, and send icons",
+        "Layout matches the visual density and spacing of the uploaded ChatGPT screenshot",
+        "Dark background color closely matches the near-black (#212121 or equivalent) from the screenshot"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Update the sidebar to render icon+label navigation rows similar to the screenshot: icons on the left of each label, uniform row height, subtle hover highlight, and a user profile row pinned to the bottom of the sidebar.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "A left sidebar with navigation items (New Chat, History, Settings)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Each sidebar nav item shows an icon to the left of its label",
+        "Rows have consistent padding and uniform height",
+        "Hovered rows display a subtle background highlight with smooth transition",
+        "A user/profile row is visible at the bottom of the sidebar"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Update the InputBox component to match the screenshot style: a single rounded pill-shaped input bar with a '+' button on the far left, placeholder text 'Ask anything', a microphone icon, and a circular send button on the far right. The send button should become active (filled/highlighted) only when text is present.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "A rounded input prompt box at the bottom center",
+          "Send button icon inside the input field"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Input bar is pill/rounded-rectangle shaped and centered with generous max-width",
+        "'+' icon button appears on the left inside the input bar",
+        "Mic icon appears to the right of the text area",
+        "Circular send button is on the far right; it activates visually when text is typed",
+        "Pressing Enter or clicking send submits the message"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Replace the current welcome screen content in ChatArea with a minimal layout: only a large bold centered heading ('What can I help you today?') on an otherwise empty dark background, removing any suggestion chip grid or decorative elements that do not appear in the reference screenshot.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "A centered welcome text (e.g., 'How can I help you today?')"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Welcome screen shows only the centered heading text, no suggestion chips",
+        "Background matches the dark near-black tone from the screenshot",
+        "Heading typography is large, bold, and white/light colored"
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify files under frontend/src/hooks/ or frontend/src/main.tsx",
+    "Do not modify files under frontend/src/components/ui",
+    "All changes must remain within the React + Tailwind stack"
+  ],
+  "nonGoals": [
+    "Adding backend persistence or Internet Identity authentication",
+    "Building with plain HTML/CSS/JS — the project uses React",
+    "Adding new navigation sections beyond New Chat, History, and Settings"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

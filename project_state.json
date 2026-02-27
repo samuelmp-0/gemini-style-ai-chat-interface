@@ -1,0 +1,126 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "A Google Gemini-style AI chat interface built with pure HTML, CSS, and JavaScript. Features a dark theme, left sidebar with navigation, top header, centered welcome text, and a bottom prompt input box. Multi-file project: index.html, style.css, script.js.",
+  "architectural_notes": [
+    "Three-file structure: index.html, style.css, script.js — no frameworks, pure HTML/CSS/JS only",
+    "Dark theme with modern minimal design inspired by Google Gemini UI",
+    "Use Inter or similar modern Google Font"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-build-a-dark-themed-gemini-style-chat-application-layout-with-a-left-sidebar-containing-new-chat-history-and-settings-navigation-items-a-top-header-displaying-the-app-name-a-centered-main-area-with-welcome-text-how-can-i-help-you-today-and-a-rounded-prompt-input-box-fixed-at-the-bottom-center-with-an-embedded-send-button-icon",
+      "title": "Build a dark-themed, Gemini-style chat application layout with: a left sidebar containing 'New Chat', 'History', and 'Settings' navigation items; a top header displaying the app name; a centered main area with welcome text ('How can I help you today?'); and a rounded prompt input box fixed at the bottom center with an embedded send button icon.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-modern-minimal-professional-dark-theme-using-the-inter-font-or-equivalent-system-sans-serif-use-consistent-spacing-alignment-smooth-hover-effects-and-subtle-transitions-throughout-all-interactive-elements",
+      "title": "Apply a modern, minimal, professional dark theme using the Inter font (or equivalent system sans-serif). Use consistent spacing, alignment, smooth hover effects, and subtle transitions throughout all interactive elements.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-make-the-layout-fully-responsive-for-both-desktop-and-mobile-viewports-on-mobile-the-sidebar-should-collapse-or-transform-into-a-mobile-friendly-navigation-pattern-so-the-chat-area-remains-usable",
+      "title": "Make the layout fully responsive for both desktop and mobile viewports. On mobile, the sidebar should collapse or transform into a mobile-friendly navigation pattern so the chat area remains usable.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-chat-interaction-logic-clicking-the-send-button-or-pressing-enter-submits-the-user-s-prompt-clears-the-input-field-and-appends-the-message-as-a-styled-user-bubble-in-a-chat-style-message-list-above-the-input-box-show-a-placeholder-ai-response-bubble-static-or-simulated-after-each-user-message",
+      "title": "Implement chat interaction logic: clicking the send button or pressing Enter submits the user's prompt, clears the input field, and appends the message as a styled user bubble in a chat-style message list above the input box. Show a placeholder AI response bubble (static or simulated) after each user message.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-redesign-the-overall-layout-to-closely-match-the-chatgpt-interface-shown-in-the-uploaded-screenshot-a-narrow-left-sidebar-with-icon-label-navigation-items-new-chat-history-settings-a-clean-top-header-showing-only-the-app-name-with-a-subtle-dropdown-indicator-a-large-centered-welcome-heading-what-can-i-help-you-today-with-no-suggestion-chips-cluttering-the-space-and-a-wide-centered-input-box-ask-anything-with-a-attachment-button-on-the-left-and-mic-send-icons-on-the-right",
+      "title": "Redesign the overall layout to closely match the ChatGPT interface shown in the uploaded screenshot: a narrow left sidebar with icon+label navigation items (New Chat, History, Settings), a clean top header showing only the app name with a subtle dropdown indicator, a large centered welcome heading ('What can I help you today?') with no suggestion chips cluttering the space, and a wide centered input box ('Ask anything') with a + attachment button on the left and mic + send icons on the right.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-sidebar-to-render-icon-label-navigation-rows-similar-to-the-screenshot-icons-on-the-left-of-each-label-uniform-row-height-subtle-hover-highlight-and-a-user-profile-row-pinned-to-the-bottom-of-the-sidebar",
+      "title": "Update the sidebar to render icon+label navigation rows similar to the screenshot: icons on the left of each label, uniform row height, subtle hover highlight, and a user profile row pinned to the bottom of the sidebar.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-inputbox-component-to-match-the-screenshot-style-a-single-rounded-pill-shaped-input-bar-with-a-button-on-the-far-left-placeholder-text-ask-anything-a-microphone-icon-and-a-circular-send-button-on-the-far-right-the-send-button-should-become-active-filled-highlighted-only-when-text-is-present",
+      "title": "Update the InputBox component to match the screenshot style: a single rounded pill-shaped input bar with a '+' button on the far left, placeholder text 'Ask anything', a microphone icon, and a circular send button on the far right. The send button should become active (filled/highlighted) only when text is present.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-the-current-welcome-screen-content-in-chatarea-with-a-minimal-layout-only-a-large-bold-centered-heading-what-can-i-help-you-today-on-an-otherwise-empty-dark-background-removing-any-suggestion-chip-grid-or-decorative-elements-that-do-not-appear-in-the-reference-screenshot",
+      "title": "Replace the current welcome screen content in ChatArea with a minimal layout: only a large bold centered heading ('What can I help you today?') on an otherwise empty dark background, removing any suggestion chip grid or decorative elements that do not appear in the reference screenshot.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Left sidebar with New Chat, History, and Settings navigation items",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Top header with app name",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Centered welcome text ('How can I help you today?')",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Rounded input prompt box at bottom center with send button icon",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Responsive layout for desktop and mobile",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Smooth hover effects and subtle transitions",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "JS: handle send on button click and Enter key, display user prompt in chat-style message layout",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Gemini-Style AI Chat Interface",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
